@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hieronim Tyszko — author of the PaKu Guides</title>
-<meta name="claude:search" content="Author website for Hieronim Tyszko, writer of the PaKu Guides: short, practical self-help ebooks and 2027 planners for busy, noisy and neurodivergent minds. Visitors browse the books, open the free companion apps and follow the author's socials. Calm lavender and deep plum design with a red accent and an illustrated comic-style portrait of the author.">
-<meta name="description" content="Hieronim Tyszko writes the PaKu Guides — short, practical books and planners for busy, noisy and neurodivergent minds, each with a free companion app.">
-<meta property="og:title" content="Hieronim Tyszko — PaKu Guides">
+<title>Hieronim Tyszko — author of the MaZuZo Guides</title>
+<meta name="claude:search" content="Author website for Hieronim Tyszko, writer of the MaZuZo Guides: short, practical self-help ebooks and 2027 planners for busy, noisy and neurodivergent minds. Visitors browse the books, open the free companion apps and follow the author's socials. Calm lavender and deep plum design with a red accent and an illustrated comic-style portrait of the author.">
+<meta name="description" content="Hieronim Tyszko writes the MaZuZo Guides — short, practical books and planners for busy, noisy and neurodivergent minds, each with a free companion app.">
+<meta property="og:title" content="Hieronim Tyszko — MaZuZo Guides">
 <meta property="og:description" content="Short, practical guides and planners for noisy minds. Each book comes with a free app.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
@@ -54,7 +54,7 @@ nav a{text-decoration:none;font-weight:600;white-space:nowrap;padding:10px 0;opa
 <section class="hero" id="top"><div class="wrap">
   <div>
     <h1>Calm, practical guides for noisy minds</h1>
-    <p>The PaKu Guides are short books and planners for anyone whose head gets loud — neurodivergent or not. Each one comes with a free app, so the ideas don't stay on the page.</p>
+    <p>The MaZuZo Guides are short books and planners for anyone whose head gets loud — neurodivergent or not. Each one comes with a free app, so the ideas don't stay on the page.</p>
     <div class="cta"><a class="btn red" href="#books">See the books</a><a class="btn" href="#apps">Try the free apps</a></div>
   </div>
   <div class="art" id="portrait">
@@ -76,7 +76,7 @@ nav a{text-decoration:none;font-weight:600;white-space:nowrap;padding:10px 0;opa
 .soon .btn{opacity:.55;pointer-events:none}
 </style>
 <section id="books"><div class="wrap">
-  <h2>The PaKu Guides</h2>
+  <h2>The MaZuZo Guides</h2>
   <p class="lead">Four short ebooks, each built around one small, repeatable habit. Read a chapter, try the exercise, use the app. Available on Amazon Kindle.</p>
   <div class="grid" id="bookGrid"></div>
 </div></section>
@@ -116,7 +116,7 @@ nav a{text-decoration:none;font-weight:600;white-space:nowrap;padding:10px 0;opa
 </style>
 <section id="apps"><div class="wrap">
   <h2>Free companion apps</h2>
-  <p class="lead">Every guide has its own app from the PaKu family. They're free, they work offline, and they install on your phone straight from the browser.</p>
+  <p class="lead">Every guide has its own app from the MaZuZo family. They're free, they work offline, and they install on your phone straight from the browser.</p>
   <div class="grid" id="appGrid"></div>
 </div></section>
 
@@ -128,7 +128,7 @@ nav a{text-decoration:none;font-weight:600;white-space:nowrap;padding:10px 0;opa
 <section id="about"><div class="wrap">
   <h2>About Hieronim</h2>
   <p>Hieronim Tyszko writes for people who know exactly what they should do and still can't start — because the room is too loud, the list is too long, or the words get stuck. His guides skip the lectures and go straight to small steps you can try today.</p>
-  <p>Every tip in the PaKu Guides is grounded in published research, and every book ends with a way to keep practising: a free app, a planner page, or a daily Anchor Note on social media.</p>
+  <p>Every tip in the MaZuZo Guides is grounded in published research, and every book ends with a way to keep practising: a free app, a planner page, or a daily Anchor Note on social media.</p>
 </div></section>
 
 <style>
@@ -147,7 +147,7 @@ nav a{text-decoration:none;font-weight:600;white-space:nowrap;padding:10px 0;opa
     <div class="socials" id="socialGrid"></div>
   </div>
   <div class="coffee">
-    <h3>Support the PaKu family</h3>
+    <h3>Support the MaZuZo family</h3>
     <p>The apps are free and will stay free. If they help you, you can buy Hieronim a coffee. It's completely voluntary and keeps new guides and apps coming.</p>
     <a class="btn red" id="coffeeLink" href="#">Buy me a coffee</a>
   </div>
@@ -166,25 +166,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 {
 /* ====== EDIT LINKS HERE ====== */
 const LINKS = {
-  anchor:   "",   // Amazon link: An Anchor in the Noise
-  unstick:  "",   // Amazon link: Unstick Your Head
+  anchor:   "https://www.amazon.com/dp/B0HTPN6VCV",   // Amazon link: An Anchor in the Noise
+  unstick:  "https://www.amazon.com/dp/B0HTM54Z1S",   // Amazon link: Unstick Your Head
   chapter:  "",   // Amazon link: One Chapter at a Time
   brave:    "",   // Amazon link: BraveVoice guide
   planners: "",   // Amazon link: 2027 planners (author page or series)
   coffee:   "https://buymeacoffee.com/Hieronim"
 };
 const BOOKS = [
-  {k:"anchor", t:"An Anchor in the Noise", s:"Grounding for overwhelmed days", d:"Simple grounding exercises for moments when everything is too much.", app:"PaKuGrounding", c:"#6b4a99"},
-  {k:"unstick", t:"Unstick Your Head", s:"Getting past decision paralysis", d:"Small, concrete steps for when you can't choose, can't start, or can't stop thinking.", app:"PaKuSteps", c:"#b8324a"},
-  {k:"chapter", t:"One Chapter at a Time", s:"Building a reading habit that lasts", d:"How to read again when focus is hard — one chapter, one day, no guilt.", app:"PaKuReading", c:"#8e6cc9"},
-  {k:"brave", t:"The BraveVoice Guide", s:"Speaking up when you freeze", d:"Practical ways to find your words when speaking feels impossible.", app:"PaKuBraveVoice", c:"#3b2357"}
+  {k:"anchor", t:"An Anchor in the Noise", s:"Grounding for overwhelmed days", d:"Simple grounding exercises for moments when everything is too much.", app:"MaZuZoGrounding", c:"#6b4a99"},
+  {k:"unstick", t:"Unstick Your Head", s:"Getting past decision paralysis", d:"Small, concrete steps for when you can't choose, can't start, or can't stop thinking.", app:"MaZuZoSteps", c:"#b8324a"},
+  {k:"chapter", t:"One Chapter at a Time", s:"Building a reading habit that lasts", d:"How to read again when focus is hard — one chapter, one day, no guilt.", app:"MaZuZoReading", c:"#8e6cc9"},
+  {k:"brave", t:"The BraveVoice Guide", s:"Speaking up when you freeze", d:"Practical ways to find your words when speaking feels impossible.", app:"MaZuZoBraveVoice", c:"#3b2357"}
 ];
 const APPS = [
-  {n:"PaKuGrounding", d:"Quick grounding when the noise gets too loud.", u:"https://zondelekpp-wq.github.io/PaKuGrounding/", c:"#6b4a99"},
-  {n:"PaKuSteps", d:"Break any stuck task into one next step.", u:"https://zondelekpp-wq.github.io/PaKuSteps/", c:"#b8324a"},
-  {n:"PaKuReading", d:"An ebook reader that unlocks one chapter at a time.", u:"https://zondelekpp-wq.github.io/PaKu/", c:"#8e6cc9"},
-  {n:"PaKuBraveVoice", d:"A speaking practice alarm for people who freeze.", u:"https://zondelekpp-wq.github.io/PaKuBraveVoice/", c:"#3b2357"},
-  {n:"PaKuPlanner", d:"The digital version of the 2027 planner.", u:"https://zondelekpp-wq.github.io/PaKuPlanner/", c:"#d7263d"}
+  {n:"MaZuZoGrounding", d:"Quick grounding when the noise gets too loud.", u:"https://zondelekpp-wq.github.io/PaKuGrounding/", c:"#6b4a99"},
+  {n:"MaZuZoSteps", d:"Break any stuck task into one next step.", u:"https://zondelekpp-wq.github.io/PaKuSteps/", c:"#b8324a"},
+  {n:"MaZuZoReading", d:"An ebook reader that unlocks one chapter at a time.", u:"https://zondelekpp-wq.github.io/PaKu/", c:"#8e6cc9"},
+  {n:"MaZuZoBraveVoice", d:"A speaking practice alarm for people who freeze.", u:"https://zondelekpp-wq.github.io/PaKuBraveVoice/", c:"#3b2357"},
+  {n:"MaZuZoPlanner", d:"The digital version of the 2027 planner.", u:"https://zondelekpp-wq.github.io/PaKuPlanner/", c:"#d7263d"}
 ];
 const SOCIALS = [
   {n:"Instagram", h:"@hieronimtyszko", u:"https://www.instagram.com/hieronimtyszko/"},
@@ -193,7 +193,7 @@ const SOCIALS = [
   {n:"Pinterest", h:"Hieronim Tyszko", u:""},
   {n:"Facebook", h:"Hieronim Tyszko", u:""},
   {n:"Reddit", h:"u/hieronimtyszko", u:"https://www.reddit.com/user/hieronimtyszko/"},
-  {n:"PaKu apps", h:"@pakufreeapp", u:"https://www.instagram.com/pakufreeapp/"}
+  {n:"MaZuZo apps", h:"@mazuzoapps", u:"https://www.instagram.com/mazuzoapps/"}
 ];
 /* ============================= */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -202,7 +202,7 @@ const ext = 'target="_blank" rel="noopener"';
 document.getElementById("bookGrid").innerHTML = BOOKS.map(b => {
   const u = LINKS[b.k];
   return `<article class="book${u ? "" : " soon"}">
-    <div class="cover" style="background:${b.c}"><small>PaKu Guides</small><b>${esc(b.t)}</b><small>Hieronim Tyszko</small></div>
+    <div class="cover" style="background:${b.c}"><small>MaZuZo Guides</small><b>${esc(b.t)}</b><small>Hieronim Tyszko</small></div>
     <div class="body"><span class="tag">${esc(b.s)}</span><p>${esc(b.d)}</p><p><strong>Free app inside:</strong> ${esc(b.app)}</p>
     <a class="btn red" href="${u ? esc(u) : "#books"}" ${u ? ext : 'aria-disabled="true"'}>${u ? "Get it on Amazon" : "Coming soon"}</a></div>
   </article>`;
@@ -210,7 +210,7 @@ document.getElementById("bookGrid").innerHTML = BOOKS.map(b => {
 
 document.getElementById("appGrid").innerHTML = APPS.map(a =>
   `<a class="app" href="${a.u ? esc(a.u) : "#apps"}" ${a.u ? ext : ""}>
-    <span class="dot" style="background:${a.c}">${esc(a.n.replace("PaKu","")[0])}</span>
+    <span class="dot" style="background:${a.c}">${esc(a.n.replace("MaZuZo","")[0])}</span>
     <h3>${esc(a.n)}</h3><p>${esc(a.d)}</p><span class="free">${a.u ? "Free · open the app" : "Free · link coming soon"}</span></a>`
 ).join("");
 
