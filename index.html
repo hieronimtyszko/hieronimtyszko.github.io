@@ -79,6 +79,7 @@ nav a{text-decoration:none;font-weight:600;white-space:nowrap;padding:10px 0;opa
   <h2>The MaZuZo Guides</h2>
   <p class="lead">Four short ebooks, each built around one small, repeatable habit. Read a chapter, try the exercise, use the app. Available on Amazon Kindle.</p>
   <div class="grid" id="bookGrid"></div>
+  <p style="margin-top:28px"><a class="btn red" href="https://www.amazon.com/author/hieronimtyszko" target="_blank" rel="noopener">All books on Amazon</a></p>
 </div></section>
 
 <style>
@@ -96,7 +97,7 @@ nav a{text-decoration:none;font-weight:600;white-space:nowrap;padding:10px 0;opa
     <p class="big">60%</p>
     <h2>The 2027 Planners</h2>
     <p>A planner that doesn't punish you for being human. Fill about 60% of it and that counts as a good week. Choose a big or pocket size, colour or black-and-white, daily or weekly layouts.</p>
-    <div class="prices"><a class="btn red" id="plannerLink" href="#">See the planners on Amazon</a></div>
+    <div class="prices"><a class="btn red" href="https://www.amazon.com/dp/B0HWGQR3XM" target="_blank" rel="noopener">Weekly, Monday start</a><a class="btn" href="https://www.amazon.com/dp/B0HWGD2GV3" target="_blank" rel="noopener">Weekly, Sunday start</a></div>
   </div>
   <ul class="rules">
     <li><b>Anchored to a habit you already have</b>Fill it in with your morning coffee or evening tea, not on willpower alone.</li>
@@ -218,8 +219,6 @@ document.getElementById("socialGrid").innerHTML = SOCIALS.map(s =>
   `<a href="${s.u ? esc(s.u) : "#follow"}" ${s.u ? ext : ""}>${esc(s.n)}<span>${esc(s.h)}</span></a>`
 ).join("");
 
-const pl = document.getElementById("plannerLink");
-if (LINKS.planners) { pl.href = LINKS.planners; pl.target = "_blank"; pl.rel = "noopener"; } else { pl.textContent = "Planners coming soon"; pl.href = "#planners"; }
 const cf = document.getElementById("coffeeLink");
 cf.href = LINKS.coffee; cf.target = "_blank"; cf.rel = "noopener";
 }
